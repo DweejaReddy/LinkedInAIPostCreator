@@ -1,0 +1,10 @@
+.pytest_cache/
+src/*.egg-info/
+__pycache__/
+.env
+linkagent.db
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.playwright/
